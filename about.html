@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="id">
 <head>
 <meta charset="utf-8"/>
@@ -22,90 +21,72 @@
 </script>
 </head>
 <body>
-<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0"><defs><symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol><symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol><symbol id="i-back" viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></symbol><symbol id="i-external" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"></path></symbol><symbol id="i-image" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 16l-5-5-8 8"></path></symbol></defs></svg>
+<!-- Kumpulan ikon (sprite SVG). Dipanggil dengan use href="#nama-ikon" di dalam svg. -->
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0"><defs>
+<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+<symbol id="i-back" viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></symbol>
+<symbol id="i-external" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"></path></symbol>
+</defs></svg>
+<!-- ===== HEADER: logo + menu navigasi. Sama di semua halaman. ===== -->
 <header class="site-header">
 <a class="brand" href="index.html">
 <span class="brand-logo">
 <img alt="" height="96" src="assets/logo.png" width="96"/>
 </span>
 <span class="brand-text">
-<strong>
-            Brilliant
-          </strong>
-<small>
-            Portfolio Siswa RPL
-          </small>
+<strong>Brilliant</strong>
+<small>Portfolio Siswa RPL</small>
 </span>
 </a>
 <div class="header-right">
 <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">
 <svg aria-hidden="true" class="i">
-<use href="#i-menu">
-</use>
+<use href="#i-menu"></use>
 </svg>
           Menu
         </button>
 <nav aria-label="Navigasi utama" class="main-nav" id="main-nav">
 <ul>
 <li>
-<a href="index.html#home">
-                HOME
-              </a>
+<a href="index.html#home">HOME</a>
 </li>
 <li>
-<a aria-current="true" href="index.html#about">
-                ABOUT
-              </a>
+<a aria-current="true" href="index.html#about">ABOUT</a>
 </li>
 <li>
-<a href="index.html#skill">
-                SKILL
-              </a>
+<a href="index.html#skill">SKILL</a>
 </li>
 <li>
-<a href="index.html#project">
-                PROJECT
-              </a>
+<a href="index.html#project">PROJECT</a>
 </li>
 <li>
-<a href="index.html#contact">
-                CONTACT
-              </a>
+<a href="index.html#contact">CONTACT</a>
 </li>
 </ul>
 </nav>
 <a class="back-link btn btn--back" href="index.html#about">
 <span class="btn__circle">
 <svg aria-hidden="true" class="i">
-<use href="#i-back">
-</use>
+<use href="#i-back"></use>
 </svg>
 </span>
-<span class="btn__label">
-            Kembali ke Home
-          </span>
+<span class="btn__label">Kembali ke Home</span>
 </a>
 </div>
 </header>
+<!-- Halaman detail = sidebar kiri (daftar isi) + konten kanan. -->
 <div class="layout">
 <aside class="sidebar">
 <nav aria-label="Isi About">
-<p class="sidebar-title">
-            Isi About
-          </p>
+<p class="sidebar-title">Isi About</p>
 <ul class="side-list">
 <li>
 <a aria-current="page" class="side-item is-active" href="#cerita">
-<span class="side-num">
-                  1
-                </span>
+<span class="side-num">1</span>
 <span class="side-text">
-<strong>
-                    Tentang saya
-                  </strong>
-<small>
-                    Cerita perjalanan
-                  </small>
+<strong>Tentang saya</strong>
+<small>Cerita perjalanan</small>
 </span>
 </a>
 </li>
@@ -113,52 +94,37 @@
 </nav>
 </aside>
 <main class="content" id="konten">
+<!-- Satu article.panel = satu isi. id panel harus sama dengan href di sidebar. -->
 <article class="panel" id="cerita">
 <header class="panel-head">
 <div class="content-top">
-<p class="breadcrumb">
-                About
-              </p>
-<p class="author">
-                Oleh Brilliant
-              </p>
+<p class="breadcrumb">About</p>
+<p class="author">Oleh Brilliant</p>
 </div>
-<h1>
-              About
-            </h1>
+<h1>About</h1>
 <p class="lead">Perkenalan singkat, perjalanan belajar, dan pengalaman praktik kerja saya.</p>
 </header>
-<section class="two-column">
+<section class="two-column two-column--single">
 <div class="card">
-<h2>
-                Perjalanan saya
-              </h2>
+<h2>Perjalanan saya</h2>
 <p>Saya Brilliant Almighty Nimbuzz Dafolky, siswa kelas XI Rekayasa Perangkat Lunak di SMK TI Bali Global Denpasar. Selama menempuh pendidikan di sekolah, saya sudah mempelajari berbagai hal, mulai dari HTML, CSS, JavaScript, hingga memahami bagaimana melakukan prompting dengan baik dan benar. Seluruh pembelajaran ini terus saya asah sebagai bekal keahlian setelah kelulusan sekolah nanti.</p>
 <p>Sebagai wujud penerapan kompetensi di dunia nyata, saya melaksanakan PKL di JPT Retailindo dan JPT Groserindo, Denpasar, pada 24 Juli sampai 21 Desember 2026. Di sana saya berkontribusi dalam pengolahan visual produk dengan bantuan AI (lebih dari 10.000 SKU), pembuatan suara pengumuman dengan ElevenLabs, pengelolaan aset visual, serta pengenalan alur kerja Git, GitHub, dan dasar Frontend. Di luar tugas perusahaan, saya juga aktif mengeksplorasi project web dan game secara mandiri untuk memperkuat fondasi teknis saya.</p>
 </div>
-<figure class="photo-frame">
-<div class="photo-slot">
-<img alt="Foto diri Brilliant" decoding="async" height="1000" loading="lazy" src="assets/foto-diri.jpg" width="800"/>
-
-</div>
-</figure>
 </section>
 <a class="btn btn--secondary" href="skill.html">
             Lihat keahlian utama
             <svg aria-hidden="true" class="i">
-<use href="#i-arrow">
-</use>
+<use href="#i-arrow"></use>
 </svg>
 </a>
 </article>
 </main>
 </div>
+<!-- ===== FOOTER ===== -->
 <footer class="site-footer">
 <p class="footer-note">
         ©
-        <span data-year="">
-          2026
-        </span>
+        <span data-year="">2026</span>
         Brilliant · Portfolio Siswa Rekayasa Perangkat Lunak · SMK TI Bali Global Denpasar
       </p>
 <div aria-label="Halaman 1 dari 1" class="page-indicator" role="img">
@@ -166,9 +132,7 @@
 <span class="dot is-active">
 </span>
 </span>
-<span class="count">
-          01 / 01
-        </span>
+<span class="count">01 / 01</span>
 </div>
 </footer>
 </body>

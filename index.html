@@ -1,25 +1,20 @@
 <!DOCTYPE html>
-
 <html lang="id">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Home | Brilliant</title>
-<meta content="Portfolio Brilliant, siswa RPL SMK TI Bali Global Denpasar: rangkuman pembelajaran web development, keahlian, pengalaman PKL, dan project belajar mandiri." name="description"/>
 <meta content="#081226" name="theme-color"/>
-<link href="https://portfoliopkl-psi.vercel.app/" rel="canonical"/>
-<!-- Open Graph: preview saat link dibagikan (WhatsApp, Facebook, Telegram, LinkedIn). Gambar: assets/og-image.jpg (1200x630) -->
 <meta content="website" property="og:type"/>
 <meta content="Brilliant | Portfolio Siswa RPL" property="og:site_name"/>
 <meta content="Brilliant | Portfolio Siswa RPL" property="og:title"/>
 <meta content="Portfolio Brilliant, siswa RPL SMK TI Bali Global Denpasar: rangkuman pembelajaran web development, keahlian, pengalaman PKL, dan project belajar mandiri." property="og:description"/>
 <meta content="https://portfoliopkl-psi.vercel.app/" property="og:url"/>
-<meta content="https://portfoliopkl-psi.vercel.app/assets/og-image.jpg" property="og:image"/>
-<meta content="image/jpeg" property="og:image:type"/>
+<meta content="https://portfoliopkl-psi.vercel.app/assets/og-image.png" property="og:image"/>
+<meta content="image/png" property="og:image:type"/>
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="Brilliant, siswa RPL SMK TI Bali Global Denpasar, pada thumbnail portofolio" property="og:image:alt"/>
-<meta content="summary_large_image" name="twitter:card"/>
 <link href="assets/logo.png" rel="icon" type="image/png"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin/>
@@ -32,61 +27,51 @@
 </script>
 </head>
 <body>
-<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0"><defs><symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol><symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol><symbol id="i-back" viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></symbol><symbol id="i-external" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"></path></symbol><symbol id="i-image" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 16l-5-5-8 8"></path></symbol></defs></svg>
+<!-- Kumpulan ikon (sprite SVG). Dipanggil dengan use href="#nama-ikon" di dalam svg. -->
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0"><defs>
+<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+<symbol id="i-external" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"></path></symbol>
+</defs></svg>
+<!-- ===== HEADER: logo + menu navigasi. Sama di semua halaman. ===== -->
 <header class="site-header">
 <a class="brand" href="index.html">
 <span class="brand-logo">
 <img alt="" height="96" src="assets/logo.png" width="96"/>
 </span>
 <span class="brand-text">
-<strong>
-            Brilliant
-          </strong>
-<small>
-            Portfolio Siswa RPL
-          </small>
+<strong>Brilliant</strong>
+<small>Portfolio Siswa RPL</small>
 </span>
 </a>
 <div class="header-right">
 <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">
 <svg aria-hidden="true" class="i">
-<use href="#i-menu">
-</use>
+<use href="#i-menu"></use>
 </svg>
           Menu
         </button>
 <nav aria-label="Navigasi utama" class="main-nav" id="main-nav">
 <ul>
 <li>
-<a aria-current="true" href="index.html#home">
-                HOME
-              </a>
+<a aria-current="true" href="index.html#home">HOME</a>
 </li>
 <li>
-<a href="index.html#about">
-                ABOUT
-              </a>
+<a href="index.html#about">ABOUT</a>
 </li>
 <li>
-<a href="index.html#skill">
-                SKILL
-              </a>
+<a href="index.html#skill">SKILL</a>
 </li>
 <li>
-<a href="index.html#project">
-                PROJECT
-              </a>
+<a href="index.html#project">PROJECT</a>
 </li>
 <li>
-<a href="index.html#contact">
-                CONTACT
-              </a>
+<a href="index.html#contact">CONTACT</a>
 </li>
 </ul>
 </nav>
 </div>
 </header>
-<main class="sections" id="konten">
 <section class="section section--hero" id="home">
 <div class="section-inner">
 <div class="hero-grid">
@@ -98,108 +83,79 @@
 <a class="btn btn--primary" href="#project">
                   Lihat project
                   <svg aria-hidden="true" class="i">
-<use href="#i-arrow">
-</use>
+<use href="#i-arrow"></use>
 </svg>
 </a>
-<a class="btn btn--secondary" href="#about">
-                  Kenali saya
-                </a>
+<a class="btn btn--secondary" href="#about">Kenali saya</a>
 </div>
 </div>
-<figure class="photo-frame">
 <div class="photo-slot">
-<img alt="Foto Brilliant" decoding="async" fetchpriority="high" height="1000" src="assets/foto-utama.jpg" width="800"/>
-
+<img alt="Foto Brilliant" decoding="async" fetchpriority="high" height="1000" src="assets/foto-profil.jpg" width="800"/>
 </div>
-</figure>
 </div>
 <div class="info-grid">
 <article class="card">
 <span class="icon">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
-<circle cx="12" cy="12" r="9">
-</circle>
-<path d="M12 11v5M12 8h.01">
-</path>
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M12 11v5M12 8h.01"></path>
 </svg>
 </span>
-<h3>
-                Tentang website
-              </h3>
+<h3>Tentang website</h3>
 <p>Portfolio untuk mendokumentasikan proses belajar, pengalaman praktik kerja, dan project mandiri saya sebagai siswa Rekayasa Perangkat Lunak.</p>
 </article>
 <article class="card">
 <span class="icon">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
-<circle cx="12" cy="12" r="9">
-</circle>
-<circle cx="12" cy="12" r="4">
-</circle>
+<circle cx="12" cy="12" r="9"></circle>
+<circle cx="12" cy="12" r="4"></circle>
 </svg>
 </span>
-<h3>
-                Tujuan website
-              </h3>
+<h3>Tujuan website</h3>
 <p>Menjadi wadah portofolio pembelajaran dan pengalaman praktik industri nyata sebagai bekal kompetensi setelah kelulusan sekolah.</p>
 </article>
 <article class="card">
 <span class="icon">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
-<path d="M4 6h16M4 12h16M4 18h10">
-</path>
+<path d="M4 6h16M4 12h16M4 18h10"></path>
 </svg>
 </span>
-<h3>
-                Isi website
-              </h3>
+<h3>Isi website</h3>
 <p>Profil (About), tiga keahlian utama (Skill), serta enam project pembelajaran mandiri (Project).</p>
 </article>
 </div>
 </div>
 </section>
+<!-- ABOUT: ringkasan. Cerita lengkap ada di about.html. -->
 <section class="section" id="about">
 <div class="section-inner">
 <div class="about-grid">
-<figure class="photo-frame">
 <div class="photo-slot">
-<img alt="Foto diri Brilliant" decoding="async" height="1000" loading="lazy" src="assets/foto-diri.jpg" width="800"/>
-
+<img alt="Foto diri Brilliant" decoding="async" height="1000" loading="lazy" src="assets/foto-profil.jpg" width="800"/>
 </div>
-</figure>
 <div class="about-text">
-<p class="eyebrow">
-                About
-              </p>
-<h2 class="section-title">
-                Tentang saya
-              </h2>
+<p class="eyebrow">About</p>
+<h2 class="section-title">Tentang saya</h2>
 <div class="card">
-<h3>
-                  Perkenalan singkat
-                </h3>
+<h3>Perkenalan singkat</h3>
 <p>Saya Brilliant, siswa kelas XI Rekayasa Perangkat Lunak di SMK TI Bali Global Denpasar. Saya aktif mempelajari web development dasar dan pemanfaatan AI, serta menyelesaikan PKL di JPT Retailindo dan JPT Groserindo sebagai bekal persiapan menuju kelulusan.</p>
 </div>
 <a class="btn btn--secondary" href="about.html">
                 Kenali saya lebih jauh
                 <svg aria-hidden="true" class="i">
-<use href="#i-arrow">
-</use>
+<use href="#i-arrow"></use>
 </svg>
 </a>
 </div>
 </div>
 </div>
 </section>
+<!-- SKILL: tiga kartu keahlian + daftar teknologi. Detail ada di skill.html. -->
 <section class="section section--soft" id="skill">
 <div class="section-inner">
 <div class="section-head">
-<p class="eyebrow">
-              Skill
-            </p>
-<h2 class="section-title">
-              Keahlian utama
-            </h2>
+<p class="eyebrow">Skill</p>
+<h2 class="section-title">Keahlian utama</h2>
 <p class="lead">Tiga fokus keahlian yang saya kembangkan melalui pembelajaran di sekolah, tugas PKL, dan eksplorasi mandiri.</p>
 </div>
 <div class="info-grid">
@@ -250,24 +206,18 @@
 <a class="btn btn--tertiary" href="skill.html">
             Lihat skill selengkapnya
             <svg aria-hidden="true" class="i">
-<use href="#i-arrow">
-</use>
+<use href="#i-arrow"></use>
 </svg>
 </a>
 </div>
 </section>
+<!-- PROJECT: satu project unggulan. Daftar lengkap ada di project-lainnya.html. -->
 <section class="section" id="project">
 <div class="section-inner">
 <div class="section-head">
-<p class="eyebrow">
-              Project
-            </p>
-<h2 class="section-title">
-              Hasil belajar mandiri
-            </h2>
-<p class="lead">
-              Satu project pilihan yang saya demokan langsung. Project belajar mandiri lainnya ada di halaman Project Lainnya.
-            </p>
+<p class="eyebrow">Project</p>
+<h2 class="section-title">Hasil belajar mandiri</h2>
+<p class="lead">Satu project pilihan yang saya demokan langsung. Project belajar mandiri lainnya ada di halaman Project Lainnya.</p>
 </div>
 <div class="featured">
 <a aria-hidden="true" class="feature-media" href="project.html#project-demo" tabindex="-1"><img alt="" decoding="async" height="800" loading="lazy" src="assets/project-demo.jpg" width="1280"/></a>
@@ -279,18 +229,14 @@
 </div>
 </div>
 <div class="more-row"><a class="btn btn--primary" href="project-lainnya.html">Lihat Project Lainnya <svg aria-hidden="true" class="i"><use href="#i-arrow"></use></svg></a></div>
-
 </div>
 </section>
+<!-- CONTACT: ganti email dan username Instagram di href dan teks kartu. -->
 <section class="section section--navy" id="contact">
 <div class="section-inner">
 <div class="section-head">
-<p class="eyebrow">
-              Contact
-            </p>
-<h2 class="section-title">
-              Hubungi saya
-            </h2>
+<p class="eyebrow">Contact</p>
+<h2 class="section-title">Hubungi saya</h2>
 <p class="lead">Tertarik berdiskusi atau ingin mengetahui lebih lanjut mengenai project dan perjalanan belajar saya? Silakan hubungi saya melalui saluran di bawah ini.</p>
 </div>
 <div class="contact-grid">
@@ -318,6 +264,7 @@
 </div>
 </section>
 </main>
+<!-- ===== FOOTER ===== -->
 <footer class="site-footer">
 <p class="footer-note">
         ©

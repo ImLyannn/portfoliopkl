@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="id">
 <head>
 <meta charset="utf-8"/>
@@ -22,120 +21,89 @@
 </script>
 </head>
 <body>
-<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0"><defs><symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol><symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol><symbol id="i-back" viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></symbol><symbol id="i-external" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"></path></symbol><symbol id="i-image" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 16l-5-5-8 8"></path></symbol></defs></svg>
+<!-- Kumpulan ikon (sprite SVG). Dipanggil dengan use href="#nama-ikon" di dalam svg. -->
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0"><defs>
+<symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+<symbol id="i-back" viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></symbol>
+<symbol id="i-external" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"></path></symbol>
+</defs></svg>
+<!-- ===== HEADER: logo + menu navigasi. Sama di semua halaman. ===== -->
 <header class="site-header">
 <a class="brand" href="index.html">
 <span class="brand-logo">
 <img alt="" height="96" src="assets/logo.png" width="96"/>
 </span>
 <span class="brand-text">
-<strong>
-            Brilliant
-          </strong>
-<small>
-            Portfolio Siswa RPL
-          </small>
+<strong>Brilliant</strong>
+<small>Portfolio Siswa RPL</small>
 </span>
 </a>
 <div class="header-right">
 <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">
 <svg aria-hidden="true" class="i">
-<use href="#i-menu">
-</use>
+<use href="#i-menu"></use>
 </svg>
           Menu
         </button>
 <nav aria-label="Navigasi utama" class="main-nav" id="main-nav">
 <ul>
 <li>
-<a href="index.html#home">
-                HOME
-              </a>
+<a href="index.html#home">HOME</a>
 </li>
 <li>
-<a href="index.html#about">
-                ABOUT
-              </a>
+<a href="index.html#about">ABOUT</a>
 </li>
 <li>
-<a aria-current="true" href="index.html#skill">
-                SKILL
-              </a>
+<a aria-current="true" href="index.html#skill">SKILL</a>
 </li>
 <li>
-<a href="index.html#project">
-                PROJECT
-              </a>
+<a href="index.html#project">PROJECT</a>
 </li>
 <li>
-<a href="index.html#contact">
-                CONTACT
-              </a>
+<a href="index.html#contact">CONTACT</a>
 </li>
 </ul>
 </nav>
 <a class="back-link btn btn--back" href="index.html#skill">
 <span class="btn__circle">
 <svg aria-hidden="true" class="i">
-<use href="#i-back">
-</use>
+<use href="#i-back"></use>
 </svg>
 </span>
-<span class="btn__label">
-            Kembali ke Home
-          </span>
+<span class="btn__label">Kembali ke Home</span>
 </a>
 </div>
 </header>
+<!-- Halaman detail = sidebar kiri (daftar isi) + konten kanan. -->
 <div class="layout">
 <aside class="sidebar">
 <nav aria-label="Isi Skill">
-<p class="sidebar-title">
-            Isi Skill
-          </p>
+<p class="sidebar-title">Isi Skill</p>
 <ul class="side-list">
 <li>
 <a aria-current="page" class="side-item is-active" href="#skill-1">
-<span class="side-num">
-                  1
-                </span>
+<span class="side-num">1</span>
 <span class="side-text">
-<strong>
-                    HTML, CSS, & JS Dasar
-                  </strong>
-<small>
-                    Web development
-                  </small>
+<strong>HTML, CSS, & JS Dasar</strong>
+<small>Web development</small>
 </span>
 </a>
 </li>
 <li>
 <a class="side-item" href="#skill-2">
-<span class="side-num">
-                  2
-                </span>
+<span class="side-num">2</span>
 <span class="side-text">
-<strong>
-                    Prompting & AI
-                  </strong>
-<small>
-                    Pengelolaan AI terarah
-                  </small>
+<strong>Prompting & AI</strong>
+<small>Pengelolaan AI terarah</small>
 </span>
 </a>
 </li>
 <li>
 <a class="side-item" href="#skill-3">
-<span class="side-num">
-                  3
-                </span>
+<span class="side-num">3</span>
 <span class="side-text">
-<strong>
-                    Microsoft Word
-                  </strong>
-<small>
-                    Laporan & dokumen kerja
-                  </small>
+<strong>Microsoft Word</strong>
+<small>Laporan & dokumen kerja</small>
 </span>
 </a>
 </li>
@@ -143,19 +111,14 @@
 </nav>
 </aside>
 <main class="content" id="konten">
+<!-- Tiga panel (skill-1, skill-2, skill-3). Hanya satu tampil; yang lain hidden dan diatur script.js lewat alamat #skill-N. -->
 <article class="panel" id="skill-1">
 <header class="panel-head">
 <div class="content-top">
-<p class="breadcrumb">
-                Skill · Web Development Dasar
-              </p>
-<p class="author">
-                Oleh Brilliant
-              </p>
+<p class="breadcrumb">Skill · Web Development Dasar</p>
+<p class="author">Oleh Brilliant</p>
 </div>
-<h1>
-              HTML, CSS & JavaScript Dasar
-            </h1>
+<h1>HTML, CSS & JavaScript Dasar</h1>
 <p class="lead">Fondasi pembuatan dan modifikasi tampilan website interaktif.</p>
 </header>
 <section class="two-column">
@@ -174,7 +137,7 @@
 </li>
 <li>
 <h3>Memodifikasi Template & Memahami Potongan Kode</h3>
-<p>Mampu membaca dan memahami cara kerja potongan kode HTML, CSS, maupun JavaScript, sehingga dapat memodifikasi struktur tampilan serta fungsionalitas komponen tanpa harus selalu membangun dari nol.</p>
+<p>Mampu membaca dan memahami cara kerja potongan kode HTML, CSS, maupun JavaScript, sehingga dapat memodifikasi struktur tampilan serta fungsionalitas komponen.</p>
 </li>
 <li>
 <h3>Kolaborasi Belajar Bersama AI</h3>
@@ -183,9 +146,7 @@
 </ul>
 </section>
 <section class="note-box">
-<h2>
-              Refleksi pribadi
-            </h2>
+<h2>Refleksi pribadi</h2>
 <p>Bagi saya, memahami esensi potongan kode jauh lebih bernilai daripada sekadar menyalin. Memodifikasi template dengan pemahaman yang benar menghemat waktu pengembangan, sembari terus melatih kemandirian saya agar kelak semakin mahir membangun arsitektur website yang utuh.</p>
 </section>
 <p class="skill-proof">
@@ -196,16 +157,10 @@
 <article class="panel" hidden="" id="skill-2">
 <header class="panel-head">
 <div class="content-top">
-<p class="breadcrumb">
-                Skill · Prompting & Pengelolaan AI
-              </p>
-<p class="author">
-                Oleh Brilliant
-              </p>
+<p class="breadcrumb">Skill · Prompting & Pengelolaan AI</p>
+<p class="author">Oleh Brilliant</p>
 </div>
-<h1>
-              Prompting & Pengelolaan AI
-            </h1>
+<h1>Prompting & Pengelolaan AI</h1>
 <p class="lead">Kemampuan menyusun prompt terstruktur dan mengarahkan berbagai model AI secara optimal.</p>
 </header>
 <section class="two-column">
@@ -233,9 +188,7 @@
 </ul>
 </section>
 <section class="note-box">
-<h2>
-              Refleksi pribadi
-            </h2>
+<h2>Refleksi pribadi</h2>
 <p>AI adalah pengganda produktivitas yang luar biasa jika dikendalikan dengan instruksi yang tepat. Kunci utama bukan membiarkan AI berpikir untuk kita, melainkan bagaimana kita merumuskan masalah secara presisi sehingga solusi yang dihasilkan akurat dan dapat dipertanggungjawabkan.</p>
 </section>
 <p class="skill-proof">
@@ -246,16 +199,10 @@
 <article class="panel" hidden="" id="skill-3">
 <header class="panel-head">
 <div class="content-top">
-<p class="breadcrumb">
-                Skill · Microsoft Word & Administrasi
-              </p>
-<p class="author">
-                Oleh Brilliant
-              </p>
+<p class="breadcrumb">Skill · Microsoft Word & Administrasi</p>
+<p class="author">Oleh Brilliant</p>
 </div>
-<h1>
-              Microsoft Word & Dokumen Kerja
-            </h1>
+<h1>Microsoft Word & Dokumen Kerja</h1>
 <p class="lead">Keterampilan penyusunan dan penataan dokumen formal secara rapi dan terstandar.</p>
 </header>
 <section class="two-column">
@@ -283,9 +230,7 @@
 </ul>
 </section>
 <section class="note-box">
-<h2>
-              Refleksi pribadi
-            </h2>
+<h2>Refleksi pribadi</h2>
 <p>Sebagai siswa Rekayasa Perangkat Lunak, kemampuan menulis dan menyusun dokumen formal sama pentingnya dengan menulis kode. Dokumentasi yang rapi dan terstruktur mencerminkan keteraturan berpikir dan memudahkan orang lain memahami hasil kerja kita.</p>
 </section>
 <p class="skill-proof">
@@ -295,12 +240,11 @@
 </article>
 </main>
 </div>
+<!-- ===== FOOTER ===== -->
 <footer class="site-footer">
 <p class="footer-note">
         ©
-        <span data-year="">
-          2026
-        </span>
+        <span data-year="">2026</span>
         Brilliant · Portfolio Siswa Rekayasa Perangkat Lunak · SMK TI Bali Global Denpasar
       </p>
 <div aria-label="Halaman 1 dari 3" class="page-indicator" role="img">
@@ -312,9 +256,7 @@
 <span class="dot">
 </span>
 </span>
-<span class="count">
-          01 / 03
-        </span>
+<span class="count">01 / 03</span>
 </div>
 </footer>
 </body>

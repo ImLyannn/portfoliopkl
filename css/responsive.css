@@ -20,16 +20,10 @@
   .side-text strong { white-space: nowrap; }
   .section--hero { min-height: auto; }
   .hero-grid, .about-grid, .two-column, .info-grid { grid-template-columns: minmax(0, 1fr); }
-  .hero-grid .photo-frame { max-width: 320px; }
-  .about-grid .photo-frame, #cerita .photo-frame { display: none; }
-  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .project-card, .project-card:nth-child(n) { grid-column: span 1; }
-  .project-card:nth-child(1) { grid-column: span 2; grid-template-columns: minmax(0, 1fr); }
-  .project-card:nth-child(1) .project-thumb { grid-row: auto; }
+  .hero-grid .photo-slot { max-width: 320px; }
+  .about-grid .photo-slot { display: none; }
 }
 @media (max-width: 560px) {
-  .project-grid { grid-template-columns: minmax(0, 1fr); }
-  .project-card, .project-card:nth-child(n) { grid-column: auto; }
   /* Hero HP: foto bulat di kiri, judul + tombol di kanan, paragraf di bawah */
   .hero-grid { grid-template-columns: minmax(0, 38%) minmax(0, 1fr); grid-template-areas: "eyebrow eyebrow" "photo title" "photo actions" "lead lead"; gap: 16px; align-items: start; }
   .hero-text { display: contents; }
@@ -39,16 +33,26 @@
   .hero-text .button-row { grid-area: actions; margin-top: 0; gap: 12px; }
   .hero-text .button-row .btn { min-height: 44px; padding: 0 18px; font-size: 0.9375rem; white-space: nowrap; }
   .hero-text .lead { grid-area: lead; font-size: 1.0625rem; }
-  .hero-grid .photo-frame { grid-area: photo; max-width: none; }
+  .hero-grid .photo-slot { grid-area: photo; max-width: none; }
   .hero-grid .photo-slot { aspect-ratio: 1; border-radius: 50%; }
   .hero-grid .photo-slot img { object-position: 50% 8%; }
-  .brand-text small { display: none; }
   .back-link .btn__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .back-link { padding: 0 10px; }
+  .brand { gap: 10px; flex: 1 1 auto; }
+  .brand-text strong, .brand-text small { white-space: nowrap; }
+  .brand-text small { letter-spacing: 0.02em; }
+  .header-right { flex: none; }
   .content-top { flex-direction: column; gap: 2px; }
   .note-box { padding: 22px; }
   .button-row { flex-direction: column; align-items: flex-start; }
   .site-footer { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 380px) {
+  .brand-text small { display: none; }
+  .brand-logo { width: 36px; height: 36px; }
+  .brand-text strong { font-size: 1.125rem; }
+  .site-header { gap: 12px; }
+  .menu-toggle { padding: 0 10px; gap: 6px; }
 }
 @media (max-width: 360px) {
   .hero-grid { grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: 12px; }

@@ -1,7 +1,12 @@
+// ProtoGame.js - game Tebak Angka. Pemain menebak angka 1-100 dengan 7 kesempatan.
+// Bagian: pengaturan, elemen halaman, state (data game), tampilan, lalu logika tebakan.
+
+// Pengaturan game: ubah angka ini untuk mengubah aturan (rentang dan jumlah kesempatan).
 const MIN = 1;
 const MAX = 100;
 const MAX_ATTEMPTS = 7;
 
+// Mengambil elemen dari ProtoGame.html lewat id-nya.
 const form = document.querySelector("#guess-form");
 const input = document.querySelector("#guess");
 const submit = document.querySelector("#submit");
@@ -19,6 +24,7 @@ const resultNumber = document.querySelector("#result-number");
 const resultCopy = document.querySelector("#result-copy");
 const restart = document.querySelector("#restart");
 
+// state = data yang berubah selama game berjalan.
 const state = {
   secret: 0,
   attemptsLeft: MAX_ATTEMPTS,
@@ -28,10 +34,12 @@ const state = {
   over: false,
 };
 
+// Membuat angka rahasia acak antara MIN dan MAX.
 function randomSecret() {
   return Math.floor(Math.random() * (MAX - MIN + 1)) + MIN;
 }
 
+// Mengatur ulang semua data untuk memulai ronde baru.
 function startGame() {
   state.secret = randomSecret();
   state.attemptsLeft = MAX_ATTEMPTS;
@@ -50,11 +58,13 @@ function startGame() {
   input.focus();
 }
 
+// Menampilkan pesan di bawah form. tone (win/low/high/warn) menentukan warnanya.
 function setFeedback(text, tone) {
   feedback.textContent = text;
   feedback.className = tone ? `feedback ${tone}` : "feedback";
 }
 
+// Menggambar titik kesempatan yang tersisa.
 function renderLives() {
   lives.replaceChildren();
   for (let i = 0; i < MAX_ATTEMPTS; i += 1) {
@@ -69,6 +79,7 @@ function renderLives() {
   );
 }
 
+// Memperbarui batas bawah/atas dan bar rentang yang masih mungkin.
 function renderRange() {
   lowBound.textContent = String(state.low);
   highBound.textContent = String(state.high);
@@ -83,6 +94,7 @@ function renderRange() {
       : `Masih mungkin: ${state.low}–${state.high}`;
 }
 
+// Menampilkan daftar tebakan sebelumnya.
 function renderHistory() {
   history.replaceChildren();
   state.guesses.forEach((guess, index) => {
@@ -98,12 +110,14 @@ function renderHistory() {
   });
 }
 
+// Memperbarui seluruh tampilan sekaligus.
 function render() {
   renderLives();
   renderRange();
   renderHistory();
 }
 
+// Mengakhiri ronde (menang atau kesempatan habis) dan menampilkan hasil.
 function endGame(won) {
   state.over = true;
   input.disabled = true;
@@ -119,6 +133,7 @@ function endGame(won) {
   restart.focus();
 }
 
+// Memeriksa tebakan: validasi dulu, lalu bandingkan dengan angka rahasia.
 function submitGuess(raw) {
   if (state.over) return;
 
@@ -178,6 +193,7 @@ function submitGuess(raw) {
   input.focus();
 }
 
+// Menghubungkan form dan tombol ke fungsi di atas, lalu memulai game pertama.
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   submitGuess(input.value.trim());

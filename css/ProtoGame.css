@@ -19,7 +19,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Outfit", "Segoe UI", sans-serif;
+  font-family: "Segoe UI", sans-serif;
   color: var(--ink);
   background:
     radial-gradient(900px 420px at 100% -10%, rgba(241, 90, 34, 0.16), transparent 60%),
@@ -68,7 +68,7 @@ body {
 
 h1 {
   margin: 0;
-  font-family: "Fraunces", Georgia, serif;
+  font-family: Georgia, serif;
   font-size: clamp(40px, 6vw, 64px);
   font-weight: 680;
   letter-spacing: -0.03em;
@@ -108,7 +108,7 @@ h1 {
 }
 
 .bound-value {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: Georgia, serif;
   font-size: 36px;
   color: var(--navy);
   line-height: 1;
@@ -319,7 +319,7 @@ input::-webkit-inner-spin-button {
 
 .result-number {
   margin: 6px 0 0;
-  font-family: "Fraunces", Georgia, serif;
+  font-family: Georgia, serif;
   font-size: 72px;
   line-height: 1;
 }

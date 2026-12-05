@@ -1,22 +1,12 @@
-// script.js - dibagi per bagian bernomor; tiap bagian berdiri sendiri.
+// script.js - dipakai di semua halaman. Dibagi 4 bagian; tiap bagian berdiri sendiri,
+// jadi satu bagian boleh dihapus tanpa merusak bagian lain.
 
-// Bagian 1: foto dan logo.
-// Kalau file gambar ada, gambar menutupi kotak placeholder.
-// Kalau file belum ada, gambar dibuang dan placeholder tetap terlihat.
-document.querySelectorAll(".photo-slot img, .brand-logo img").forEach(function (img) {
-  const wadah = img.parentElement;
-  function berhasil() { wadah.classList.add("has-image"); }
-  function gagal() { img.remove(); }
-  if (img.complete) {
-    if (img.naturalWidth > 0) berhasil(); else gagal();
-  } else {
-    img.addEventListener("load", berhasil);
-    img.addEventListener("error", gagal);
-  }
-});
-
-// Bagian 2: menampilkan satu panel pada satu waktu (halaman About, Skill, Project).
-// Panel dipilih lewat alamat (#project-4). Sidebar, indikator, dan tombol Back browser ikut berubah.
+// ------------------------------------------------------------
+// Bagian 1: menampilkan satu panel pada satu waktu
+// (dipakai di halaman About, Skill, dan Project).
+// Panel dipilih lewat alamat, contoh: project.html#project-4.
+// Sidebar, penanda halaman di footer, dan tombol Back browser ikut berubah.
+// ------------------------------------------------------------
 const panels = document.querySelectorAll(".panel");
 const sideLinks = document.querySelectorAll(".side-item");
 const dots = document.querySelectorAll(".page-indicator .dot");
@@ -24,22 +14,26 @@ const count = document.querySelector(".page-indicator .count");
 const indicator = document.querySelector(".page-indicator");
 
 function showPanel(id, pindah) {
+  // cari nomor panel yang id-nya cocok (kalau tidak ada, pakai panel pertama)
   let index = 0;
   panels.forEach(function (panel, i) {
     if (panel.id === id) index = i;
   });
 
+  // tampilkan panel terpilih, sembunyikan yang lain
   panels.forEach(function (panel, i) {
     panel.hidden = i !== index;
   });
 
-  // sidebar hanya menampilkan kelompoknya: demo langsung, atau project lainnya
+  // di halaman Project, sidebar hanya menampilkan satu kelompok:
+  // "demo" (panel pertama) atau "lain" (project lainnya)
   const grup = index === 0 ? "demo" : "lain";
   sideLinks.forEach(function (link) {
     const li = link.closest("li");
     if (li && link.dataset.group) li.hidden = link.dataset.group !== grup;
   });
 
+  // tandai item sidebar yang aktif
   sideLinks.forEach(function (link, i) {
     link.classList.toggle("is-active", i === index);
     if (i === index) link.setAttribute("aria-current", "page");
@@ -53,6 +47,7 @@ function showPanel(id, pindah) {
     daftar.scrollTo({ left: tab.offsetLeft - (daftar.clientWidth - tab.offsetWidth) / 2, behavior: "smooth" });
   }
 
+  // titik-titik dan angka "01 / 06" di footer
   dots.forEach(function (dot, i) {
     dot.classList.toggle("is-active", i === index);
   });
@@ -71,13 +66,16 @@ function showPanel(id, pindah) {
   }
 }
 
+// jalankan hanya di halaman yang punya panel
 if (panels.length > 0) {
   window.addEventListener("hashchange", function () { showPanel(location.hash.slice(1), true); });
   showPanel(location.hash.slice(1), false);
 }
 
-// Bagian 3: tombol Menu untuk layar kecil.
+// ------------------------------------------------------------
+// Bagian 2: tombol Menu untuk layar kecil (HP).
 // Menu menutup saat: link diklik, area luar diklik, atau tombol Esc ditekan.
+// ------------------------------------------------------------
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector("#main-nav");
 
@@ -104,7 +102,9 @@ if (menuToggle && mainNav) {
   });
 }
 
-// Bagian 5: di index.html, tandai menu navbar sesuai bagian yang sedang terlihat.
+// ------------------------------------------------------------
+// Bagian 3: di index.html, tandai menu navbar sesuai bagian yang sedang terlihat.
+// ------------------------------------------------------------
 const sections = document.querySelectorAll(".section");
 if (sections.length > 0 && "IntersectionObserver" in window) {
   const navLinks = document.querySelectorAll(".main-nav a");
@@ -123,7 +123,9 @@ if (sections.length > 0 && "IntersectionObserver" in window) {
   sections.forEach(function (section) { pengamat.observe(section); });
 }
 
-// Bagian 6: tahun otomatis di footer.
+// ------------------------------------------------------------
+// Bagian 4: tahun otomatis di footer (isi <span data-year>).
+// ------------------------------------------------------------
 document.querySelectorAll("[data-year]").forEach(function (el) {
   el.textContent = new Date().getFullYear();
 });

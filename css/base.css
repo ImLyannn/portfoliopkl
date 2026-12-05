@@ -1,9 +1,14 @@
-/* base.css - token, reset, tipografi. Dunia visual: kertas hangat + tinta + satu aksen vermilion. */
+/* base.css - pengaturan dasar: warna, font, dan reset.
+   Mau ganti warna website? Cukup ubah nilai di :root di bawah ini.
+   Tema: latar biru navy gelap + aksen biru langit. */
 :root {
   color-scheme: dark;
+  /* Warna: --paper latar utama, --paper-2 latar kartu/bagian, --ink warna teks, --muted teks redup, --accent warna sorotan (tombol, garis) */
   --paper: #081226; --paper-2: #0e1d3d; --ink: #e8eefc; --muted: #9fb0d0; --line: rgba(148, 170, 220, 0.24);
   --on-ink: #b8c5e3; --accent: #38bdf8; --accent-deep: #7dd3fc; --navy-mid: #13306b;
+  /* --r lengkung sudut, --gutter jarak kiri-kanan halaman */
   --r: 14px; --gutter: clamp(20px, 5vw, 56px);
+  /* Nama --serif hanya nama lama; kedua font ini sebenarnya sans-serif (judul = Plus Jakarta Sans, isi = Inter) */
   --serif: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
@@ -23,4 +28,3 @@ h2 { font-size: 1.5rem; }
 h3 { font-size: 1.2rem; }
 p { text-wrap: pretty; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
