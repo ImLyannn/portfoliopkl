@@ -91,7 +91,8 @@
 .about-text .card, .project-layout .card, .two-column .card { background: rgba(255, 255, 255, 0.04); }
 .featured, .project-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
 .feature-media, .row-media { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--paper-2); box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7); transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
-.feature-media img, .row-media img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+.feature-media img, .row-media img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0; }
+.row-media img { aspect-ratio: 2 / 1; }
 .feature-media:hover, .row-media:hover { transform: translateY(-6px); border-color: var(--accent); box-shadow: 0 24px 50px -18px rgba(56, 189, 248, 0.55); }
 .feature-text, .row-text { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .feature-text h3, .row-text h2 { font-size: clamp(1.75rem, 3.6vw, 2.75rem); text-transform: uppercase; }

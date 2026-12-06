@@ -1,6 +1,7 @@
 /* responsive.css - tablet dan smartphone. */
 @media (max-width: 1000px) {
-  .project-layout { display: flex; flex-direction: column; gap: 32px; }
+  .project-layout { display: flex; flex-direction: column; align-items: stretch; gap: 32px; }
+  .pl-media { width: 100%; }
   .layout-col { display: contents; }
   .pl-media { order: 1; } .pl-about { order: 2; } .pl-role { order: 3; } .pl-challenge { order: 4; } .pl-result { order: 5; }
 }
