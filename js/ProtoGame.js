@@ -1,12 +1,6 @@
-// ProtoGame.js - game Tebak Angka. Pemain menebak angka 1-100 dengan 7 kesempatan.
-// Bagian: pengaturan, elemen halaman, state (data game), tampilan, lalu logika tebakan.
-
-// Pengaturan game: ubah angka ini untuk mengubah aturan (rentang dan jumlah kesempatan).
 const MIN = 1;
 const MAX = 100;
 const MAX_ATTEMPTS = 7;
-
-// Mengambil elemen dari ProtoGame.html lewat id-nya.
 const form = document.querySelector("#guess-form");
 const input = document.querySelector("#guess");
 const submit = document.querySelector("#submit");
