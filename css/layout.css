@@ -5,7 +5,7 @@
 .sidebar { align-self: start; position: sticky; top: 96px; }
 .content, .panel { display: flex; flex-direction: column; gap: 40px; min-width: 0; }
 .sections { flex: 1; }
-.section { position: relative; display: flex; align-items: center; padding: clamp(72px, 10vw, 128px) var(--gutter); }
+.section { position: relative; display: flex; align-items: center; padding: clamp(36px, 10vw, 128px) var(--gutter); }
 .section--hero { min-height: calc(100svh - 68px); border-bottom: 2px solid var(--line); background: radial-gradient(55% 55% at 88% 0%, rgba(56, 189, 248, 0.2), transparent 70%), radial-gradient(50% 60% at 0% 100%, rgba(59, 91, 219, 0.3), transparent 70%), var(--paper); }
 .section--soft { background: linear-gradient(180deg, var(--paper-2), var(--paper)); border-block: 2px solid var(--line); }
 .section--navy { background: radial-gradient(60% 80% at 100% 0%, rgba(56, 189, 248, 0.14), transparent 70%), linear-gradient(135deg, #0b1f4a, #050d1f); color: var(--ink); }
